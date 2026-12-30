@@ -1,3 +1,5 @@
+[Published catalog](https://www.eudoxys.com/docs)
+
 # Eudoxys Library
 
 | Title | Git | Documentation | Status | Description |
